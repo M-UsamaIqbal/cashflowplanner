@@ -1,0 +1,16 @@
+{
+  "name": "Calm Cash – ADHD Budget Planner",
+  "short_name": "Calm Cash",
+  "description": "A calm, offline budget planner. One number for what is safe to spend today.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5EFE3",
+  "theme_color": "#4D7356",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
